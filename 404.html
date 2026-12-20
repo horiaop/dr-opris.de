@@ -63,13 +63,12 @@ p { margin: 0 0 1em; }
 .kopf .wrap { display: flex; justify-content: space-between; align-items: stretch; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .karte { background: var(--weiss); border-radius: 10px; }
 .kopf .karte { display: flex; align-items: center; padding: .75rem 1.25rem; }
-.marke { display: inline-block; color: var(--schiefer); text-decoration: none; line-height: 1.05; }
-.marke b { display: block; font-weight: 500; font-size: 1.45rem; letter-spacing: -.01em; }
-.marke span { display: flex; justify-content: space-between; font-size: .72rem; color: var(--grau); margin-top: .3rem; }
-.marke span i { font-style: normal; }
-.kopf .rechts { gap: 1.25rem; }
-.logo { display: block; line-height: 0; }
-.logo img { height: 44px; width: auto; }
+.marke { display: inline-flex; align-items: center; gap: .85rem; color: var(--schiefer); text-decoration: none; line-height: 1.05; }
+.marke b { display: block; white-space: nowrap; font-weight: 500; font-size: 1.45rem; letter-spacing: -.01em; }
+.marke .name { display: block; }
+.marke .zeichen { width: 48px; height: 48px; border-radius: 9px; flex: none; }
+.marke .name > span { display: flex; justify-content: space-between; font-size: .72rem; color: var(--grau); margin-top: .3rem; }
+.marke .name > span i { font-style: normal; }
 .foto { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0 0 2rem; }
 .praxislogo { display: block; width: 220px; max-width: 70%; height: auto; margin: .25rem 0 .5rem; }
 .knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.4rem; background: var(--schiefer); color: #fff; border: 1px solid var(--schiefer); border-radius: 6px; font-weight: 400; font-size: 1rem; text-decoration: none; transition: background .15s, border-color .15s; }
@@ -138,7 +137,7 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
 .fuss a { color: var(--sand); text-decoration: none; }
 .fuss a:hover { color: #fff; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-@media (max-width: 30rem) { .kopf .wrap { gap: .6rem; } .kopf .karte { padding: .6rem .8rem; } .marke b { font-size: 1.1rem; } .marke span { font-size: .62rem; } .kopf .knopf { padding: .5rem .9rem; } .kopf .knopf .lang { display: none; } .logo { display: none; } }
+@media (max-width: 30rem) { .kopf .wrap { gap: .6rem; } .kopf .karte { padding: .55rem .7rem; } .marke b { font-size: .98rem; white-space: nowrap; } .marke .name > span { font-size: .55rem; } .marke .zeichen { width: 34px; height: 34px; border-radius: 6px; } .marke { gap: .55rem; } .kopf .knopf { padding: .5rem .9rem; } .kopf .knopf .lang { display: none; } }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -164,10 +163,9 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
 <header class="kopf">
   <div class="wrap">
     <div class="karte">
-      <a class="marke" href="/"><b>Daiana und Horia Opris</b><span aria-label="Mund, Kiefer, Gesicht"><i>M</i><i>U</i><i>N</i><i>D</i><i>·</i><i>K</i><i>I</i><i>E</i><i>F</i><i>E</i><i>R</i><i>·</i><i>G</i><i>E</i><i>S</i><i>I</i><i>C</i><i>H</i><i>T</i></span></a>
+      <a class="marke" href="/"><img class="zeichen" src="/icon-512.png" width="512" height="512" alt=""><span class="name"><b>Daiana und Horia Opris</b><span aria-label="Mund, Kiefer, Gesicht"><i>M</i><i>U</i><i>N</i><i>D</i><i>·</i><i>K</i><i>I</i><i>E</i><i>F</i><i>E</i><i>R</i><i>·</i><i>G</i><i>E</i><i>S</i><i>I</i><i>C</i><i>H</i><i>T</i></span></span></a>
     </div>
-    <div class="karte rechts">
-      <a class="logo" href="https://mkg-erkelenz.de/" rel="noopener external"><img src="/bilder/mkg-erkelenz-logo.png" width="570" height="328" alt="MKG Erkelenz"></a>
+    <div class="karte">
       <a class="knopf" href="https://mkg-erkelenz.de/kontakt/" rel="noopener external">Termin<span class="lang">&nbsp;in der Praxis</span></a>
     </div>
   </div>
