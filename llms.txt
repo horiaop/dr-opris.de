@@ -1,14 +1,17 @@
 # Daiana und Horia Opris
 
-> Persönliche Website von Daiana Opris und Dr. Horia Opris, Fachärzte für Mund-, Kiefer- und Gesichtschirurgie, beide als Arzt und Zahnarzt approbiert. Die Website ist im Aufbau; ab 2027 gemeinsam in eigener Praxis.
+> Persönliche Website von Daiana Opris und Dr. Horia Opris, Fachärzte für Mund-, Kiefer- und Gesichtschirurgie, beide als Arzt und Zahnarzt approbiert. Ab 1. Januar 2027 führen sie gemeinsam die Praxis MKG Erkelenz (Tenholter Straße 43a, 41812 Erkelenz), Nachfolge von Dr. Gregor Wagner.
 
 ## Seiten
 
-- [Startseite](https://dr-opris.de/): Kurzvorstellung, Kontakt per E-Mail (horia (at) dr-opris.de), Terminbuchung für Dr. Horia Opris über Doctolib (derzeit AllDent Zahnzentrum Essen), Impressum und Datenschutz
+- [Startseite](https://dr-opris.de/): Kurzvorstellung, Praxis MKG Erkelenz mit Adresse, Telefon und Öffnungszeiten, Profile, Impressum und Datenschutz
+
+## Praxis
+
+- [MKG Erkelenz](https://mkg-erkelenz.de/): Website der Praxis, Terminvereinbarung über https://mkg-erkelenz.de/kontakt/, Telefon 02431 94 61 51, E-Mail praxis@mkg-erkelenz.de
 
 ## Externe Profile
 
-- [Doctolib, Dr. Horia Opris](https://www.doctolib.de/mund-kiefer-gesichtschirurgie/essen/horia-opris)
 - [LinkedIn, Dr. Horia Opris](https://www.linkedin.com/in/horia-octavian-opris-57b0a274/)
 - [Instagram, Dr. Horia Opris](https://www.instagram.com/dr.horia.opris/)
 - [ResearchGate, Daiana Opris](https://www.researchgate.net/profile/Daiana-Opris)
