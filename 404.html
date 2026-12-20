@@ -60,6 +60,10 @@ p { margin: 0 0 1em; }
 .leiste .zeile { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
 
 /* Kopf mit zwei weißen Karten */
+.kopf { position: sticky; top: 0; z-index: 10; }
+.kopf .karte { transition: box-shadow .2s; }
+.kopf.schwebt .karte { box-shadow: 0 6px 24px rgba(20,22,23,.12); }
+html { scroll-padding-top: 7rem; }
 .kopf .wrap { display: flex; justify-content: space-between; align-items: stretch; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .karte { background: var(--weiss); border-radius: 10px; }
 .kopf .karte { display: flex; align-items: center; padding: .75rem 1.25rem; }
@@ -298,6 +302,9 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
 </footer>
 <script>
 (function(){
+  var kopf=document.querySelector('.kopf');
+  function schwebe(){ kopf.classList.toggle('schwebt', window.scrollY>8); }
+  addEventListener('scroll',schwebe,{passive:true}); schwebe();
   function openTarget(){
     var id=location.hash.slice(1); if(!id) return;
     var d=document.getElementById(id);
