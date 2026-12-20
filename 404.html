@@ -15,7 +15,9 @@
 <meta property="og:title" content="Daiana und Horia Opris · Mund-, Kiefer- und Gesichtschirurgie">
 <meta property="og:description" content="Zwei Fachärzte für MKG-Chirurgie, als Arzt und Zahnarzt approbiert. Ab 1. Januar 2027 gemeinsam in der Praxis MKG Erkelenz.">
 <meta property="og:url" content="https://dr-opris.de/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://dr-opris.de/bilder/opris-duo-1600.jpg">
+<meta property="og:image:alt" content="Daiana Opris und Dr. Horia Opris">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
@@ -61,9 +63,15 @@ p { margin: 0 0 1em; }
 .kopf .wrap { display: flex; justify-content: space-between; align-items: stretch; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .karte { background: var(--weiss); border-radius: 10px; }
 .kopf .karte { display: flex; align-items: center; padding: .75rem 1.25rem; }
-.marke { color: var(--schiefer); text-decoration: none; line-height: 1.05; }
+.marke { display: inline-block; color: var(--schiefer); text-decoration: none; line-height: 1.05; }
 .marke b { display: block; font-weight: 500; font-size: 1.45rem; letter-spacing: -.01em; }
-.marke span { display: block; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--grau); margin-top: .25rem; }
+.marke span { display: flex; justify-content: space-between; font-size: .72rem; color: var(--grau); margin-top: .3rem; }
+.marke span i { font-style: normal; }
+.kopf .rechts { gap: 1.25rem; }
+.logo { display: block; line-height: 0; }
+.logo img { height: 44px; width: auto; }
+.foto { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0 0 2rem; }
+.praxislogo { display: block; width: 220px; max-width: 70%; height: auto; margin: .25rem 0 .5rem; }
 .knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.4rem; background: var(--schiefer); color: #fff; border: 1px solid var(--schiefer); border-radius: 6px; font-weight: 400; font-size: 1rem; text-decoration: none; transition: background .15s, border-color .15s; }
 .knopf:hover { background: var(--schiefer-dunkel); border-color: var(--schiefer-dunkel); color: #fff; }
 .knopf.hell { background: var(--creme); color: var(--schiefer); border-color: var(--creme); }
@@ -130,7 +138,7 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
 .fuss a { color: var(--sand); text-decoration: none; }
 .fuss a:hover { color: #fff; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-@media (max-width: 30rem) { .kopf .wrap { gap: .6rem; } .kopf .karte { padding: .6rem .8rem; } .marke b { font-size: 1.1rem; } .marke span { font-size: .62rem; letter-spacing: .16em; } .kopf .knopf { padding: .5rem .9rem; } .kopf .knopf .lang { display: none; } }
+@media (max-width: 30rem) { .kopf .wrap { gap: .6rem; } .kopf .karte { padding: .6rem .8rem; } .marke b { font-size: 1.1rem; } .marke span { font-size: .62rem; } .kopf .knopf { padding: .5rem .9rem; } .kopf .knopf .lang { display: none; } .logo { display: none; } }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -156,9 +164,10 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
 <header class="kopf">
   <div class="wrap">
     <div class="karte">
-      <a class="marke" href="/"><b>Daiana und Horia Opris</b><span>Mund · Kiefer · Gesicht</span></a>
+      <a class="marke" href="/"><b>Daiana und Horia Opris</b><span aria-label="Mund, Kiefer, Gesicht"><i>M</i><i>U</i><i>N</i><i>D</i><i>·</i><i>K</i><i>I</i><i>E</i><i>F</i><i>E</i><i>R</i><i>·</i><i>G</i><i>E</i><i>S</i><i>I</i><i>C</i><i>H</i><i>T</i></span></a>
     </div>
-    <div class="karte">
+    <div class="karte rechts">
+      <a class="logo" href="https://mkg-erkelenz.de/" rel="noopener external"><img src="/bilder/mkg-erkelenz-logo.png" width="570" height="328" alt="MKG Erkelenz"></a>
       <a class="knopf" href="https://mkg-erkelenz.de/kontakt/" rel="noopener external">Termin<span class="lang">&nbsp;in der Praxis</span></a>
     </div>
   </div>
@@ -172,6 +181,7 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
         <h1>Daiana und Horia Opris</h1>
       </div>
       <div>
+        <img class="foto" src="/bilder/opris-duo-1000.jpg" srcset="/bilder/opris-duo-1000.jpg 1000w, /bilder/opris-duo-1600.jpg 1600w" sizes="(min-width: 60rem) 40rem, 100vw" width="1600" height="694" alt="Daiana Opris und Dr. Horia Opris in der Praxis MKG Erkelenz" fetchpriority="high">
         <p class="gross">Wir sind zwei Fachärzte für Mund-, Kiefer- und Gesichtschirurgie, beide als Arzt und Zahnarzt approbiert. Ausgebildet in Klausenburg, tätig im Rheinland.</p>
         <p>Ab 1. Januar 2027 führen wir gemeinsam die Praxis <a href="https://mkg-erkelenz.de/" rel="noopener external">MKG Erkelenz</a> und übernehmen sie von Dr. Gregor Wagner. Schwerpunkte sind Implantologie, Zahn- und Kieferchirurgie, ergänzende Behandlungen sowie Eingriffe in Sedierung oder Vollnarkose.</p>
         <p class="leise">Auf dieser persönlichen Seite finden Sie bald auch unseren Werdegang, unsere Forschung und unsere Publikationen.</p>
@@ -183,7 +193,7 @@ h3 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .25rem; }
     <div class="wrap raster">
       <div>
         <div class="marker"><span class="nr">02</span><span class="etikett">Praxis</span></div>
-        <h2>MKG Erkelenz</h2>
+        <h2><img class="praxislogo" src="/bilder/mkg-erkelenz-logo-hell.png" width="570" height="328" alt="MKG Erkelenz"></h2>
         <p class="leise">Facharztpraxis für Mund-, Kiefer- und Gesichtschirurgie, Implantologie und Ästhetik</p>
       </div>
       <div>
